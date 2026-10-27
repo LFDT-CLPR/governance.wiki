@@ -1,5 +1,5 @@
 # 📘 Agendas and Minutes
 
-## TSC Call
-- [2026-10-26](TSCCall20261026)
-- [2026-11-02](TSCCall20261102)
+## Weekly Call
+- [2026-10-26](Weekly20261026)
+- [2026-11-02](Weekly20261102)
