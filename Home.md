@@ -17,7 +17,7 @@ This wiki hosts every community meeting agenda, meeting minutes, action items an
 
 Join our [Weekly sync calls](https://zoom-lfx.platform.linuxfoundation.org/meetings/lf-decentralized-trust-labs?view=week&occurrence=1793023200)
 
-Past meeting recordings can be found in the public [LFX calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/lf-decentralized-trust-labs).
+Past meeting recordings can be found in the public [LFX calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/lf-decentralized-trust-labs), and on this [YouTube playlist](https://www.youtube.com/playlist?list=PLBA5OSrroMe8). 
 
 Discord:
 1. Join the [Linux Foundation Decentralized Trust (LFDT)](https://discord.gg/hyperledger) Server
